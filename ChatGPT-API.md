@@ -1,3 +1,6 @@
+### generatePlan input
+A string, containing the string of data from google map api in the form of json, start time of the plan.
+
 ### Plan Pattern returned by GPT:
 ```
 {
